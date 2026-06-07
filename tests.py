@@ -47,3 +47,6 @@ def test_actualizar_minimo_no_cambia():
     importe, producto = actualizar_minimo(300.0, 200.0, "P002", "P001")
     assert importe == 200.0
     assert producto == "P001"
+
+def test_error_intencional():
+    assert 100 == 200  
