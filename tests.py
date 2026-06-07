@@ -46,4 +46,7 @@ def test_actualizar_minimo_nuevo_menor():
 def test_actualizar_minimo_no_cambia():
     importe, producto = actualizar_minimo(300.0, 200.0, "P002", "P001")
     assert importe == 200.0
-    assert producto == "P001"
+    assert producto == "P001" 
+
+def test_validacion_correcta():
+    assert calcular_importe(5, 20.0) == 100.0
